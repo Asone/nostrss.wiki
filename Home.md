@@ -2,7 +2,7 @@
 
 ## France 
 
-|name                   | public_key                                                      |
+|name                   | Nostr public key                                                     |
 |-----------------------|-----------------------------------------------------------------|
 | Le Figaro              | npub1nm02fpuwfhz5kewysscjmdsgym6ald038pxxfawqwvhzcf06t9sqsl6pru |
 | Le Courrier International | npub1v2j62m3y8f6l80tn6fmp2hpgzzd2n6dtmlwpdgm3dfu8hm7zjwsq4ft8zv |
