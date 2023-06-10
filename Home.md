@@ -14,11 +14,9 @@
 | Reporterre             | npub1xfcx47e3y7p2g7s0g0h3sz2nf3dshed8pa3a5f6dum75f287z4jqutv4pg |
 | Numerama               | npub1jr6lqcz0l56m967qyxg6c2he4unkgch4uf0hxafgjdhzyjhg95lqr83heh |
 | Next Inpact             | npub1wjjjj67fpx4njq2es6cj2l8u5patr43su7xtsmnyr3k637r7qjxq24q05j |
-| Blast              | npub1mwjhlyk3hxv6ck7dkcmwgdrveya4vt9j739e7guq6syja7qhpxkqt5ypqd |
 | Challenges              | npub17j7jjfpquvdz4m3q7jvsrsmlnytgryummevmqp8fwyfuzd946guswn8g7v |
 | Ouest France              | npub1pxxu7faa2lmly24un7cvz859l76psvej7mqphmfwqkgnyejtqkysj8fr43 |
 | Huffington Post              | npub1qrevz5z8z37pxap7ruueetmdw4vdrt8n7ps7uu42lg67ygg7flxsw7ujeu |
 | Le Monde Diplomatique | npub130t92dyv5rpm2e4wyklp6kfwttkp2mhpsfvugu7r4zhtgm54v4dsc0kwgn | 
 | Street Press | npub19qz70kvd8rednyfltj9casr8urm9rqds9hcupqet09wk4x30l0hsjt89w9 | 
 | La Lettre A | npub1kcnzw0je86t6pzgld9ca9f2ssmqyrvnzlqttmvjlhq5salg9pcmqqxfq76 |
-| Blast | npub1zkdfejswamrx49h7l0hmjdkj6luj7cn6rhpa88hcsemre5h88g3qkrq45w | 
