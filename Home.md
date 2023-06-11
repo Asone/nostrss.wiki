@@ -20,3 +20,11 @@
 | Le Monde Diplomatique | npub130t92dyv5rpm2e4wyklp6kfwttkp2mhpsfvugu7r4zhtgm54v4dsc0kwgn | 
 | Street Press | npub19qz70kvd8rednyfltj9casr8urm9rqds9hcupqet09wk4x30l0hsjt89w9 | 
 | La Lettre A | npub1kcnzw0je86t6pzgld9ca9f2ssmqyrvnzlqttmvjlhq5salg9pcmqqxfq76 |
+
+## Canada 
+
+|name                   | Nostr public key                                                     |
+|-----------------------|-----------------------------------------------------------------|
+| Le journal de Montréal| npub1drwhle3xuk89nsc5tydc62wd9hdt73vswlec5s7fk352nt7s8vsq574fhj |
+| Le devoir | npub12lh9nny6ap6p5nrav3dgy7hrymue964p45664grhsef67d4d34fskd6yt8 |
+| La presse.ca | npub10494gp4hrexkmzmz5s6af9xlv3nr9d6m2c4we7nrkkptrh3lu05s303lkh | 
