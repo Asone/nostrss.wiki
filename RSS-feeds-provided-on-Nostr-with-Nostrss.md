@@ -1,6 +1,6 @@
 ℹ️ Feel free to open an issue if you want some RSS feeds to be added on my personal instance or if you run yourself some feeds and want it indexed below ℹ️ 
 
-# Media RSS feeds on Nostr :
+# Media RSS feeds on Nostr
 
 ## France 
 
