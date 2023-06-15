@@ -9,6 +9,7 @@
 | Le Figaro              | npub1nm02fpuwfhz5kewysscjmdsgym6ald038pxxfawqwvhzcf06t9sqsl6pru |
 | Le Courrier International | npub1v2j62m3y8f6l80tn6fmp2hpgzzd2n6dtmlwpdgm3dfu8hm7zjwsq4ft8zv |
 | Libération             | npub1acu5h7rxa74lt7064s7v2d8xj8lrpxpadahep0e0v0rre0vzx2rsx68grf |
+| L'équipe | npub1v0fr4ay4fcx3h78mzcuml4k6ynpj46pd2ae48f43x2d6l695yansd3w9f4 | 
 | Le Monde                | npub15c907df9a6t2zxlmfekv3s5xddj0s2sys6r4s9tfgmjvvrapn30q4u4rmr |
 | Mediapart | npub1mwjhlyk3hxv6ck7dkcmwgdrveya4vt9j739e7guq6syja7qhpxkqt5ypqd | 
 | Les echos | npub1rfwsfuvuc3m5r7jc6lns60wdy9ym0evukzry7pyxee5z6ulg600su4vrfs | 
