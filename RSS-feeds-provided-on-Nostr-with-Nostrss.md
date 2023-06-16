@@ -23,6 +23,7 @@
 | Le Monde Diplomatique | npub130t92dyv5rpm2e4wyklp6kfwttkp2mhpsfvugu7r4zhtgm54v4dsc0kwgn | 
 | Street Press | npub19qz70kvd8rednyfltj9casr8urm9rqds9hcupqet09wk4x30l0hsjt89w9 | 
 | La Lettre A | npub1kcnzw0je86t6pzgld9ca9f2ssmqyrvnzlqttmvjlhq5salg9pcmqqxfq76 |
+| Huffington Post fr | npub1qrevz5z8z37pxap7ruueetmdw4vdrt8n7ps7uu42lg67ygg7flxsw7ujeu |
 
 ## Canada 
 
