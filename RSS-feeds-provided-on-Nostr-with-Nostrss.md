@@ -24,6 +24,7 @@
 | Street Press | npub19qz70kvd8rednyfltj9casr8urm9rqds9hcupqet09wk4x30l0hsjt89w9 | 
 | La Lettre A | npub1kcnzw0je86t6pzgld9ca9f2ssmqyrvnzlqttmvjlhq5salg9pcmqqxfq76 |
 | Huffington Post fr | npub1qrevz5z8z37pxap7ruueetmdw4vdrt8n7ps7uu42lg67ygg7flxsw7ujeu |
+| Reflets.info | npub1kxvx522nwx9fknhf97epgveltafmflcrz3aq5fdt9uatuj6gz7fs0530yz | 
 
 ## Canada 
 
