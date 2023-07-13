@@ -33,3 +33,12 @@
 | Le journal de Montréal| npub1drwhle3xuk89nsc5tydc62wd9hdt73vswlec5s7fk352nt7s8vsq574fhj |
 | Le devoir | npub12lh9nny6ap6p5nrav3dgy7hrymue964p45664grhsef67d4d34fskd6yt8 |
 | La presse.ca | npub10494gp4hrexkmzmz5s6af9xlv3nr9d6m2c4we7nrkkptrh3lu05s303lkh | 
+
+## Switzerland
+ 
+|name                   | Nostr public key                                                     |
+|-----------------------|-----------------------------------------------------------------|
+| heidi.news            | npub1aj75j04qvtzjhfar54rnrudp59x2gx0x3l3x37zqrszqaxxnvxsscephl3 | 
+| lematin.ch            | npub17veq0j0fdhcpwxr2rn6zghy26eua35d7fvph5uhgyxy0fh4du53s3px3fa | 
+| La tribune de genève | npub1a4mcjww2arxlwekdnltxfkvmzaylapk6cd3vywgzwdac9gsn0amsfpfytq |
+| letemps.ch | npub1fxuxv0cvxcdamvaa6s600cjfkz9jrd2gknyue54qgvrzm3p6tjgs7u63at | 
